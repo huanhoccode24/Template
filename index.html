@@ -1,26 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./style.css" />
     <link rel="icon" href="./public/favicon.ico" />
     <title>Document</title>
 </head>
+
 <body>
     <header class="header-sections">
         <div class="container">
             <div class="header-row">
-                <!-- Logo -->
+                <!-- left-col: Logo -->
                 <a href="#" class="logo" aria-label="home-page">
-                    <img src="./public/img/svg/logo.svg" alt="">
+                    <img src="./public/img/svg/logo.svg" alt="" />
                 </a>
 
+                <!-- right-col: menu -->
                 <nav class="nav-menu">
                     <a href="#about" class="nav-link"><span>About</span></a>
                     <a href="#mission" class="nav-link"><span>Mission</span></a>
                     <a href="#product" class="nav-link"><span>Product</span></a>
-                    <a href="#contact" class="nav-link" style="width: 180px">
+                    <a href="#contact" class="nav-link" style="width: 180px;">
                         <button class="btn btn-primary">Contact</button>
                     </a>
                 </nav>
@@ -29,48 +32,376 @@
     </header>
 
     <main>
-        <!-- Banner Section -->
-        <section class="section" id="banner">
+        <!-- Intro Section -->
+        <section class="section" id="intro">
             <div class="container">
-                <div class="banner-row">
-                    <!-- text info -->
-                    <div class="col-info">
-                        <div class="info-wrapper">
+                <div class="content-block-row">
+                    <!-- left content: text -->
+                    <div class="col-content">
+                        <div class="content-wrapper">
                             <h6>Landing page template for developers & startups</h6>
-                            <p>Beautifully designed templates using React.js, ant design and styled-components! Save weeks of time and build your landing page in minutes.</p>
-                            <div class="btn-group">
+                            <p>
+                                Beautifully designed templates using React.js, ant design and
+                                styled-components! Save weeks of time and build your landing
+                                page in minutes.
+                            </p>
+                            <div class="button-wrapper">
                                 <a href="#about" class="btn btn-primary">Explore</a>
                                 <a href="#about" class="btn btn-secondary">Learn more</a>
-                            </div>  
+                            </div>
                         </div>
                     </div>
-                    <!-- image -->
+                    <!-- right content: image -->
                     <div class="col-image">
                         <div class="image-wrapper">
-                            <img src="./public/img/svg/developer.svg" alt="Coder">
+                            <img src="./public/img/svg/developer.svg" alt="Coder" />
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        
+
         <section class="section introduce-block" id="introduce-block">
             <div class="container">
-                <div class="introduce-block-wrapper">
+                <div class="introduce-wrapper">
                     <h6>Introduce your product quickly & effectively</h6>
-                    <p>Landy comes with multi-lingual support, all of the content is stored in the JSON files, so that you can manage the texts without having any prior knowledge in developing web applications using React.js.</p>
+                    <p>
+                        Landy comes with multi-lingual support, all of the content is
+                        stored in the JSON files, so that you can manage the texts without
+                        having any prior knowledge in developing web applications using
+                        React.js.
+                    </p>
                     <a href="#mission" class="btn btn-primary">Get started</a>
                 </div>
             </div>
         </section>
 
-        <section class="section", id="about">
+        <!-- Begin: About Section -->
+        <section class="section" , id="about">
             <div class="container">
-                <div class="">
+                <div class="content-block-row reverse">
+                    <!-- left content: text -->
+                    <div class="col-content">
+                        <div class="content-wrapper">
+                            <h6>Light, fast & responsive</h6>
+                            <p>
+                                This template is ready to use, so you don't need to change
+                                anything at a component level, unless you want to customize
+                                the default styling.
+                            </p>
 
+                            <!-- Sub content -->
+                            <div class="sub-content">
+                                <div class="sub-content-item">
+                                    <img src="./public/img/svg/notes.svg" alt="notes" />
+                                    <h6 class="sub-title">Why Antd?</h6>
+                                    <p class="sub-description">
+                                        Ant Design is a React UI library that has a lot of
+                                        easy-to-use components for building elegant UI.
+                                    </p>
+                                </div>
+                                <div class="sub-content-item">
+                                    <img src="./public/img/svg/notes.svg" alt="notes" />
+                                    <h6 class="sub-title">Why styled-components?</h6>
+                                    <p class="sub-description">
+                                        Styled Components gives you total control over your
+                                        components.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- right content: image -->
+                    <div class="col-image">
+                        <div class="image-wrapper">
+                            <img src="./public/img/svg/graphs.svg" alt="Graphs" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End: About Section -->
+
+        <!-- Ready made sections -->
+        <section class="section" id="mission">
+            <div class="container">
+                <div class="content-block-row">
+                    <!-- Text -->
+                    <div class="col-content">
+                        <div class="content-wrapper">
+                            <h6>Ready made sections</h6>
+                            <p>
+                                Landy comes with a set of ready to use sections to help you
+                                easily create a landing page for your own brand, with all the
+                                content your startup desires. In order to replace any dummy
+                                elements (text, image, etc..) all you need to do is go to
+                                content folder and input your real content.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Image -->
+                    <div class="col-image">
+                        <div class="image-wrapper">
+                            <img src="./public/img/svg/product-launch.svg" alt="product-launch" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End -->
+
+        <!-- That's about it! -->
+        <section class="section" id="product">
+            <div class="container">
+                <div class="content-block-row reverse">
+                    <!-- Text -->
+                    <div class="col-content">
+                        <div class="content-wrapper">
+                            <h6>That's about it</h6>
+                            <p>
+                                If you are familiar with React, or SPA frameworks in general,
+                                there shouldn't be any confusing parts about this template. if
+                                not, you can always reach out to me and I'll try me best to
+                                answer your questions.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Image -->
+                    <div class="col-image">
+                        <div class="image-wrapper">
+                            <img src="./public/img/svg/waving.svg" alt="waving" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End -->
+
+        <!-- Contact Form  -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="row">
+                    <!-- Text -->
+                    <div class="col-content">
+                        <div class="content-wrapper">
+                            <h6>Contact form</h6>
+                            <p>
+                                The following form demonstrates form validation in action.
+                                Contact form component reduces the amount of time it is being
+                                re-rendered by the user as it embraces uncontrolled form
+                                validation to reduce any unnecessary performance penalty.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <div class="col-image">
+                        <form class="form-group" id="contactform" autocomplete="off" novalidate>
+                            <div class="input">
+                                <label for="name" class="label">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name">
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            <div class="input">
+                                <label for="email" class="label">Email</label>
+                                <input type="email" id="email" name="email" placeholder="Your Email">
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            <div class="input">
+                                <label for="message" class="label">Message</label>
+                                <textarea id="message" name="message" placeholder="Your Message"></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+                            <div class="form-btn">
+                                <button type="submit" class="btn btn-primary">Submit</button>
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-row">
+                <!-- Contact -->
+                <div class="footer-col-1">
+                    <h4 class="footer-heading">Contact</h4>
+                    <a href="#" class="footer-link">Tell us everything</a>
+                    <p class="footer-description">Do you have any questions? Feel free to reach out.</p>
+                    <a href="huanhoccode24@gmail.com" class="footer-message">Let's Chat</a>
+                </div>
+
+                <!-- Policy -->
+                <div class="footer-col-2">
+                    <h4 class="footer-heading">Policy</h4>
+                    <a href="#" class="footer-link">Application Security</a>
+                    <a href="#" class="footer-link">Software Principles</a>
+                </div>
+
+                <!-- Support -->
+                <div class="footer-col-3">
+                    <div class="footer-space"></div>
+                    <a href="#" class="footer-link">Support Center</a>
+                    <a href="#" class="footer-link">Customer Support</a>
+                </div>
+            </div>
+
+            <div class="footer-row">
+                <!-- Address -->
+                <div class="footer-col-1">
+                    <div class="footer-space"></div>
+                    <h4 class="footer-heading">Address</h4>
+                    <p class="footer-description">Rancho Santa Margarita</p>
+                    <p class="footer-description">2131 Elk Street</p>
+                    <p class="footer-description">California</p>
+                </div>
+
+                <!-- Company -->
+                <div class="footer-col-2">
+                    <h4 class="footer-heading">Company</h4>
+                    <a href="#" class="footer-link">About</a>
+                    <a href="#" class="footer-link">Blog</a>
+                    <a href="#" class="footer-link">Press</a>
+                    <a href="#" class="footer-link">Careers & Culture</a>
+                </div>
+
+                <!-- Language -->
+                <div class="footer-col-3">
+                    <h4 class="footer-heading bTIUXg">Language</h4>
+                    <div class="lang-switch">
+                        <button class="lang-btn" aria-label="Select English">
+                            <img src="./public/img/svg/united-states.svg" alt="Eng Language" />
+                        </button>
+                        <button class="lang-btn" aria-label="Select Spanish">
+                            <img src="./public/img/svg/spain.svg" alt="Spanish Language" />
+                        </button>
+                    </div>
+                </div>
+            </div>
+    </footer>
+
+    <!-- Copyright -->
+    <section class="footer-copyright">
+        <div class="container container-border">
+            <div class="footer-copyright-row" style="padding-top: 3rem;">
+                <!-- logo -->
+                <a href="#" class="logo" aria-label="homepage">
+                    <img src="./public/img/svg/logo.svg" alt="Logo" />
+                </a>
+
+
+                <!-- right content -->
+                <div class="footer-content-right">
+                    <!-- Social media icons -->
+                    <a href="#" class="social-icon" aria-label="Github">
+                        <img src="./public/img/svg/github.svg" alt="Github" />
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Twitter">
+                        <img src="./public/img/svg/twitter.svg" alt="Twitter" />
+                    </a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">
+                        <img src="./public/img/svg/linkedin.svg" alt="LinkedIn" />
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Medium">
+                        <img src="./public/img/svg/medium.svg" alt="Medium" />
+                    </a>
+                    <a href="https://ko-fi.com/Y8Y7H8BNJ" target="_blank" rel="noopener noreferrer">
+                        <img src="https://storage.ko-fi.com/cdn/kofi3.png?v=3" alt="Buy Me a Coffee at ko-fi.com" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll Button-->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <img src="./public/img/svg/scroll-top.svg" alt="Scroll to Top" />
+    </button>
+
+    <script>
+        const scrollTopBtn = document.getElementById("scrollToTop");
+
+        scrollTopBtn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+
+        // Validate form
+        const form = document.getElementById("contactform");
+        const nameInput = document.getElementById("name");
+        const emailInput = document.getElementById("email");
+        const messageInput = document.getElementById("message");
+
+        const nameErr = document.getElementById("nameError");
+        const emailErr = document.getElementById("emailError");
+        const messageErr = document.getElementById("messageError");
+
+        // Email validation
+        const validEmail = (email) => {
+            const regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            return regex.test(email);
+        }
+
+        nameInput.addEventListener("input", () => {
+            if (nameInput.value.trim() !== "") {
+                nameErr.textContent = ""
+            }
+        })
+
+        emailInput.addEventListener("input", () => {
+            if (validEmail(emailInput.value)) {
+                emailErr.textContent = ""
+            }
+        })
+
+        messageInput.addEventListener("input", () => {
+            if (messageInput.value.trim() !== "") {
+                messageErr.textContent = ""
+            }
+        })
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            let formValid = true;
+
+            nameErr.textContent = "";
+            emailErr.textContent = "";
+            messageErr.textContent = "";
+
+            if (nameInput.value.trim() === "") {
+                nameErr.textContent = "Name is required"
+                formValid = false;
+            }
+
+            const checkEmail = emailInput.value.trim();
+            if (checkEmail === "") {
+                emailErr.textContent = "Email is required"
+                formValid = false;
+            } else if (!validEmail(checkEmail)) {
+                emailErr.textContent = "Email address is invalid"
+                formValid = false;
+            }
+
+            if (messageInput.value.trim() === "") {
+                messageErr.textContent = "Message is required"
+                formValid = false;
+            }
+
+            // Success Action
+            if (formValid) {
+                alert(`Thank you, ${nameInput.value.trim()}! Your message has been sent successfully.`);
+                form.reset();
+            }
+        })
+
+    </script>
+
 </body>
+
 </html>
